@@ -1,0 +1,58 @@
+{
+  "captures": {
+    "museum-guide": {
+      "snapshot_id": "sha256:ed514415f7ca6a24fff754aac57f88d1ed6482a786403149d80f97d73beb5b7f",
+      "sections": {
+        "hours": "The North Gallery opens Saturday at 11:00. Last entry is 16:30.",
+        "workshop": "The paper lantern workshop is at 14:00 in the Atrium."
+      }
+    }
+  },
+  "packets": [
+    {
+      "id": "current-hours",
+      "claim": "The North Gallery opens Saturday at 11:00.",
+      "citation": {
+        "source": "museum-guide",
+        "snapshot_id": "sha256:ed514415f7ca6a24fff754aac57f88d1ed6482a786403149d80f97d73beb5b7f",
+        "section": "hours",
+        "quote": "The North Gallery opens Saturday at 11:00."
+      }
+    },
+    {
+      "id": "stale-hours",
+      "claim": "The North Gallery opens Saturday at 10:00.",
+      "citation": {
+        "source": "museum-guide",
+        "snapshot_id": "sha256:dc352d0e3ea97cf56e869d9b7d4caf98cd216f3a63cda58af36ee55f34c441dd",
+        "section": "hours",
+        "quote": "The North Gallery opens Saturday at 10:00."
+      }
+    },
+    {
+      "id": "no-citation",
+      "claim": "There is a print workshop on Sunday.",
+      "citation": null
+    },
+    {
+      "id": "wrong-section",
+      "claim": "The paper lantern workshop is at 14:00.",
+      "citation": {
+        "source": "museum-guide",
+        "snapshot_id": "sha256:ed514415f7ca6a24fff754aac57f88d1ed6482a786403149d80f97d73beb5b7f",
+        "section": "hours",
+        "quote": "The paper lantern workshop is at 14:00 in the Atrium."
+      }
+    },
+    {
+      "id": "unproven-claim",
+      "claim": "The paper lantern workshop is free.",
+      "citation": {
+        "source": "museum-guide",
+        "snapshot_id": "sha256:ed514415f7ca6a24fff754aac57f88d1ed6482a786403149d80f97d73beb5b7f",
+        "section": "workshop",
+        "quote": "The paper lantern workshop is at 14:00 in the Atrium."
+      }
+    }
+  ]
+}
